@@ -1,70 +1,118 @@
-# Getting Started with Create React App
+# 🏢 Companies Directory – React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A responsive and modular **React application** that allows users to **search, filter, sort, and paginate** through a list of companies.  
+Built using **React Hooks, reusable components, and pure CSS styling**.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Live Demo
 
-### `npm start`
+👉 [View Deployed App]([https://your-deployment-link.com](https://profound-bunny-06381b.netlify.app/))  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧠 Overview
 
-### `npm test`
+This project demonstrates core React concepts — including **state management**, **component composition**, and **conditional rendering** — in a clean, production-style layout.  
+The app fetches data from a local `companies.json` file and enables users to:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+✅ Search companies by name  
+✅ Filter by **location** and **industry**  
+✅ Sort results (ascending/descending)  
+✅ Navigate results with **pagination**  
+✅ Enjoy a **fully responsive** design
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Folder Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+src/
+│
+├── components/
+│ ├── Filters.jsx
+│ ├── CompanyTable.jsx
+│ ├── Pagination.jsx
+│ └── LoaderError.jsx
+│
+├── utils/
+│ └── fetchCompanies.js
+│
+├── App.jsx
+├── App.css
+└── index.js
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🧩 Component Details
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### **App.jsx**
+- Manages all core states: `companies`, `filtered`, `search`, `location`, `industry`, `sortKey`, `page`, etc.  
+- Fetches data using the `fetchCompanies()` utility.  
+- Handles filtering, sorting, and pagination logic using `useEffect` hooks.  
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### **Filters.jsx**
+- Contains input fields and dropdowns for filtering and sorting.  
+- Fully controlled through props from `App.jsx`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### **CompanyTable.jsx**
+- Displays company data in a responsive table format.  
+- Shows a “No companies found” message when no results match filters.
 
-## Learn More
+### **Pagination.jsx**
+- Manages navigation between pages.  
+- Disables previous/next buttons when at boundaries.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### **LoaderError.jsx**
+- Displays “Loading…” or error messages based on fetch status.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### **fetchCompanies.js**
+- Utility function that fetches JSON data and handles errors gracefully.
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 💻 Tech Stack
 
-### Analyzing the Bundle Size
+| Technology | Purpose |
+|-------------|----------|
+| **React** | Component-based UI |
+| **JavaScript (ES6)** | Logic & state management |
+| **CSS** | Styling & responsiveness |
+| **JSON** | Mock data source |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🧾 Sample Data (`companies.json`)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```json
+[
+  { "id": 1, "name": "TechNova", "location": "Bangalore", "industry": "IT" },
+  { "id": 2, "name": "GreenWorks", "location": "Delhi", "industry": "Energy" },
+  { "id": 3, "name": "FinPro", "location": "Mumbai", "industry": "Finance" },
+  { "id": 4, "name": "EduSmart", "location": "Chennai", "industry": "Education" },
+  { "id": 5, "name": "HealthCorp", "location": "Hyderabad", "industry": "Healthcare" },
+  { "id": 6, "name": "AeroLink", "location": "Pune", "industry": "Aerospace" }
+]
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# Clone repository
+git clone https://github.com/acpm1221/Assesment-Companies-Directory-
 
-### Deployment
+# Navigate to project folder
+cd companies-directory
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# Install dependencies
+npm install
 
-### `npm run build` fails to minify
+# Start the development server
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+🧑‍💻 Author
+
+Anmol Kumar
+Frontend Developer | React Enthusiast
+📧 anmol.kumar.fsd@gmail.com
+
+
+
+
