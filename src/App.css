@@ -1,0 +1,246 @@
+
+html, body, #root {
+  height: 100%;
+  min-height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+
+.container {
+  width: 96vw;
+  max-width: 900px;
+  min-height: 70vh;
+  margin: 48px auto 32px auto;
+  background: #ffffffcc;
+  border-radius: 16px;
+  box-shadow: 0 8px 40px 4px #4964fa23;
+  display: flex;
+  flex-direction: column;
+  padding: 38px 24px 28px 24px;
+  transition: box-shadow .24s;
+}
+
+.container:hover {
+  box-shadow: 0 12px 60px 8px #6670fa36;
+}
+
+
+h1 {
+  font-size: 2.1rem;
+  color: #2350a8;
+  margin-bottom: 25px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+
+.filters {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+  justify-content: center;
+  width: 100%;
+}
+
+.filters input,
+.filters select {
+  padding: 13px 16px;
+  font-size: 1rem;
+  background: #f9fafe;
+  border-radius: 6px;
+  border: 1.4px solid #bed2fc;
+  color: #273140;
+  outline: none;
+  min-width: 156px;
+  transition: border-color .2s, box-shadow .2s;
+  box-shadow: 0 2px 12px #dde8fb03;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #4784ed;
+  box-shadow: 0 2px 14px #9dc8fa18;
+}
+
+.sort-btn {
+  font-size: 1.25rem;
+  padding: 0 13px;
+  height: 46px;
+  border-radius: 6px;
+  border: 1.3px solid #bed2fc;
+  background: #f3f7fe;
+  cursor: pointer;
+  color: #3d5ea7;
+  transition: background .18s, border-color .19s;
+}
+
+.sort-btn:hover,
+.sort-btn:focus {
+  border-color: #4784ed;
+  background: #e2edfd;
+  color: #1d39aa;
+}
+
+
+table {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #7a8ff31a;
+  border-collapse: collapse;
+  margin-bottom: 22px;
+  background: #fcfcff;
+  table-layout: auto;
+}
+
+th, td {
+  text-align: left;
+  padding: 13px 10px;
+  border-bottom: 1px solid #e8edfb;
+  max-width: 220px;
+  overflow-wrap: break-word;
+  font-size: 1.03rem;
+}
+
+th {
+  background: linear-gradient(90deg, #eaf4ff 80%, #e2eafd 100%);
+  color: #3377d3;
+  font-weight: 600;
+  font-size: 1.09rem;
+  letter-spacing: 0.5px;
+}
+
+tr:hover td {
+  background: #f5faff;
+  transition: background .14s;
+}
+
+.state {
+  padding: 30px 0;
+  text-align: center;
+  color: #9aa5ba;
+  font-size: 1.1rem;
+}
+
+.error {
+  color: #e03d3d;
+  font-weight: 500;
+}
+
+.empty {
+  color: #6b7ca2;
+  font-weight: 500;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  margin-top: 5px;
+  margin-bottom: 8px;
+  width: 100%;
+}
+
+.pagination button {
+  padding: 10px 19px;
+  background: #4784ed;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .19s;
+  box-shadow: 0 2.5px 10px #4784ed23;
+}
+
+.pagination button:hover,
+.pagination button:focus {
+  background: #2d5ab4;
+}
+
+.pagination button:disabled {
+  background: #e3eefb;
+  color: #b8b8b8;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+
+.pagination span {
+  font-size: 1.1rem;
+  color: #214599;
+  font-weight: 500;
+}
+
+
+
+
+
+@media (max-width: 900px) {
+  .container {
+    max-width: 99vw;
+    padding: 24px 7px 20px 7px;
+  }
+  th, td {
+    font-size: 0.97rem;
+  }
+}
+
+
+@media (max-width: 640px) {
+  .filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+  }
+  .container {
+    box-shadow: 0 0px 0px #ffffff;
+    border-radius: 0;
+    margin: 0;
+    padding: 17px 2vw 18px 2vw;
+    width: 100vw;
+    min-height: unset;
+  }
+  h1 {
+    font-size: 1.19rem;
+    padding: 0 0.2rem;
+    margin-bottom: 13px;
+  }
+  table, th, td {
+    font-size: 0.93rem;
+    padding: 8px 1.2vw;
+  }
+  .pagination button {
+    font-size: 0.96rem;
+    padding: 9px 13px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  th, td {
+    font-size: 0.88rem;
+    padding: 6px 0.8vw;
+  }
+  .filters input,
+  .filters select {
+    min-width: 80vw;
+    width: 96vw;
+    font-size: 0.95rem;
+    padding: 8px 5px;
+  }
+}
+

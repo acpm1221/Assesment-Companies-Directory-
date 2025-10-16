@@ -1,0 +1,572 @@
+[
+  { "id": 1, "name": "SkyHigh Data", "location": "Nagpur", "industry": "IT" },
+  {
+    "id": 2,
+    "name": "Eco Innovations",
+    "location": "Jaipur",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 3,
+    "name": "Nova Industries",
+    "location": "Indore",
+    "industry": "Edtech"
+  },
+  {
+    "id": 4,
+    "name": "Sprout Ventures",
+    "location": "Jaipur",
+    "industry": "Consulting"
+  },
+  { "id": 5, "name": "Acme Inc", "location": "Pune", "industry": "Blockchain" },
+  {
+    "id": 6,
+    "name": "AstroTech 6",
+    "location": "Lucknow",
+    "industry": "Telecom"
+  },
+  { "id": 7, "name": "VantaEdge 7", "location": "Delhi", "industry": "Media" },
+  { "id": 8, "name": "Orbitex 8", "location": "Noida", "industry": "Retail" },
+  {
+    "id": 9,
+    "name": "MindMechanics 9",
+    "location": "Hyderabad",
+    "industry": "Agritech"
+  },
+  {
+    "id": 10,
+    "name": "Bright Future 10",
+    "location": "Pune",
+    "industry": "Finance"
+  },
+  {
+    "id": 11,
+    "name": "Glide Systems 11",
+    "location": "Jaipur",
+    "industry": "IT"
+  },
+  {
+    "id": 12,
+    "name": "Zenith Corp 12",
+    "location": "Delhi",
+    "industry": "Travel"
+  },
+  {
+    "id": 13,
+    "name": "PrimeOps 13",
+    "location": "Ahmedabad",
+    "industry": "Finance"
+  },
+  {
+    "id": 14,
+    "name": "Flexiflow 14",
+    "location": "Bangalore",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 15,
+    "name": "PixelWorks 15",
+    "location": "Nagpur",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 16,
+    "name": "UrbanNext 16",
+    "location": "Delhi",
+    "industry": "Consulting"
+  },
+  {
+    "id": 17,
+    "name": "Epic Innovators 17",
+    "location": "Lucknow",
+    "industry": "Edtech"
+  },
+  {
+    "id": 18,
+    "name": "GreenCore 18",
+    "location": "Ahmedabad",
+    "industry": "Manufacturing"
+  },
+  { "id": 19, "name": "DataSphere 19", "location": "Jaipur", "industry": "IT" },
+  {
+    "id": 20,
+    "name": "InfoEdge 20",
+    "location": "Bangalore",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 21,
+    "name": "PureBox 21",
+    "location": "Kolkata",
+    "industry": "Logistics"
+  },
+  {
+    "id": 22,
+    "name": "Vertex Solutions 22",
+    "location": "Nagpur",
+    "industry": "Retail"
+  },
+  {
+    "id": 23,
+    "name": "SkyHigh Data 23",
+    "location": "Nagpur",
+    "industry": "Telecom"
+  },
+  {
+    "id": 24,
+    "name": "Covalent Technologies 24",
+    "location": "Gurgaon",
+    "industry": "Agritech"
+  },
+  {
+    "id": 25,
+    "name": "Solaris Corp 25",
+    "location": "Pune",
+    "industry": "Energy"
+  },
+  {
+    "id": 26,
+    "name": "CodeNest 26",
+    "location": "Bangalore",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 27,
+    "name": "Bold Matrix 27",
+    "location": "Delhi",
+    "industry": "Retail"
+  },
+  {
+    "id": 28,
+    "name": "EdgeNet 28",
+    "location": "Lucknow",
+    "industry": "Telecom"
+  },
+  {
+    "id": 29,
+    "name": "VantaEdge 29",
+    "location": "Jaipur",
+    "industry": "Logistics"
+  },
+  {
+    "id": 30,
+    "name": "NanoByte 30",
+    "location": "Mumbai",
+    "industry": "Retail"
+  },
+  {
+    "id": 31,
+    "name": "MindMechanics 31",
+    "location": "Lucknow",
+    "industry": "Energy"
+  },
+  {
+    "id": 32,
+    "name": "UrbanNext 32",
+    "location": "Nagpur",
+    "industry": "Media"
+  },
+  { "id": 33, "name": "GreenCore 33", "location": "Indore", "industry": "IT" },
+  {
+    "id": 34,
+    "name": "SkyHigh Data 34",
+    "location": "Coimbatore",
+    "industry": "Consulting"
+  },
+  {
+    "id": 35,
+    "name": "Eco Innovations 35",
+    "location": "Bangalore",
+    "industry": "Logistics"
+  },
+  {
+    "id": 36,
+    "name": "Bright Future 36",
+    "location": "Coimbatore",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 37,
+    "name": "LuminaFlex 37",
+    "location": "Noida",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 38,
+    "name": "FutureGen 38",
+    "location": "Hyderabad",
+    "industry": "Retail"
+  },
+  {
+    "id": 39,
+    "name": "MapleLeaf Inc 39",
+    "location": "Chennai",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 40,
+    "name": "Apex Media 40",
+    "location": "Pune",
+    "industry": "E-commerce"
+  },
+  {
+    "id": 41,
+    "name": "Epic Innovators 41",
+    "location": "Hyderabad",
+    "industry": "Edtech"
+  },
+  {
+    "id": 42,
+    "name": "CodeNest 42",
+    "location": "Mumbai",
+    "industry": "Consulting"
+  },
+  {
+    "id": 43,
+    "name": "Steady Brains 43",
+    "location": "Ahmedabad",
+    "industry": "Telecom"
+  },
+  {
+    "id": 44,
+    "name": "SmartLoom 44",
+    "location": "Chennai",
+    "industry": "Agritech"
+  },
+  {
+    "id": 45,
+    "name": "Glide Systems 45",
+    "location": "Bangalore",
+    "industry": "Retail"
+  },
+  {
+    "id": 46,
+    "name": "LuminaFlex 46",
+    "location": "Delhi",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 47,
+    "name": "PureBox 47",
+    "location": "Hyderabad",
+    "industry": "Travel"
+  },
+  {
+    "id": 48,
+    "name": "Neuron Dynamics 48",
+    "location": "Bangalore",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 49,
+    "name": "MapleLeaf Inc 49",
+    "location": "Nagpur",
+    "industry": "Finance"
+  },
+  {
+    "id": 50,
+    "name": "Bright Future 50",
+    "location": "Nagpur",
+    "industry": "E-commerce"
+  },
+  {
+    "id": 51,
+    "name": "NanoByte 51",
+    "location": "Nagpur",
+    "industry": "Consulting"
+  },
+  {
+    "id": 52,
+    "name": "VantaEdge 52",
+    "location": "Kolkata",
+    "industry": "Finance"
+  },
+  {
+    "id": 53,
+    "name": "Flexiflow 53",
+    "location": "Kolkata",
+    "industry": "Media"
+  },
+  {
+    "id": 54,
+    "name": "FinHub 54",
+    "location": "Noida",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 55,
+    "name": "SnapRide 55",
+    "location": "Coimbatore",
+    "industry": "Energy"
+  },
+  {
+    "id": 56,
+    "name": "Nova Industries 56",
+    "location": "Nagpur",
+    "industry": "Telecom"
+  },
+  {
+    "id": 57,
+    "name": "Visionary Labs 57",
+    "location": "Lucknow",
+    "industry": "Consulting"
+  },
+  {
+    "id": 58,
+    "name": "Covalent Technologies 58",
+    "location": "Noida",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 59,
+    "name": "UrbanNext 59",
+    "location": "Kolkata",
+    "industry": "Retail"
+  },
+  {
+    "id": 60,
+    "name": "Acme Inc 60",
+    "location": "Noida",
+    "industry": "Retail"
+  },
+  {
+    "id": 61,
+    "name": "Silverline Tech 61",
+    "location": "Coimbatore",
+    "industry": "Agritech"
+  },
+  {
+    "id": 62,
+    "name": "BetaTech 62",
+    "location": "Jaipur",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 63,
+    "name": "Solaris Corp 63",
+    "location": "Kolkata",
+    "industry": "Consulting"
+  },
+  {
+    "id": 64,
+    "name": "NanoByte 64",
+    "location": "Jaipur",
+    "industry": "Agritech"
+  },
+  {
+    "id": 65,
+    "name": "MindMechanics 65",
+    "location": "Coimbatore",
+    "industry": "Edtech"
+  },
+  {
+    "id": 66,
+    "name": "PrimeOps 66",
+    "location": "Indore",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 67,
+    "name": "GreenCore 67",
+    "location": "Bangalore",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 68,
+    "name": "Apex Media 68",
+    "location": "Pune",
+    "industry": "Finance"
+  },
+  {
+    "id": 69,
+    "name": "Eco Innovations 69",
+    "location": "Kolkata",
+    "industry": "Travel"
+  },
+  {
+    "id": 70,
+    "name": "AstroTech 70",
+    "location": "Delhi",
+    "industry": "Finance"
+  },
+  {
+    "id": 71,
+    "name": "Covalent Technologies 71",
+    "location": "Lucknow",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 72,
+    "name": "QuantumSoft 72",
+    "location": "Jaipur",
+    "industry": "IT"
+  },
+  {
+    "id": 73,
+    "name": "SmartLoom 73",
+    "location": "Delhi",
+    "industry": "E-commerce"
+  },
+  {
+    "id": 74,
+    "name": "FinHub 74",
+    "location": "Chennai",
+    "industry": "Logistics"
+  },
+  {
+    "id": 75,
+    "name": "Steady Brains 75",
+    "location": "Gurgaon",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 76,
+    "name": "Silverline Tech 76",
+    "location": "Chennai",
+    "industry": "Agritech"
+  },
+  {
+    "id": 77,
+    "name": "Helio Innovations 77",
+    "location": "Ahmedabad",
+    "industry": "Blockchain"
+  },
+  {
+    "id": 78,
+    "name": "IgniteWorks 78",
+    "location": "Nagpur",
+    "industry": "Media"
+  },
+  {
+    "id": 79,
+    "name": "LuminaFlex 79",
+    "location": "Gurgaon",
+    "industry": "Telecom"
+  },
+  {
+    "id": 80,
+    "name": "DataSphere 80",
+    "location": "Delhi",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 81,
+    "name": "PureBox 81",
+    "location": "Bangalore",
+    "industry": "Media"
+  },
+  {
+    "id": 82,
+    "name": "BluePeak 82",
+    "location": "Nagpur",
+    "industry": "Media"
+  },
+  {
+    "id": 83,
+    "name": "FutureGen 83",
+    "location": "Pune",
+    "industry": "Retail"
+  },
+  {
+    "id": 84,
+    "name": "EdgeNet 84",
+    "location": "Noida",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 85,
+    "name": "Solaris Corp 85",
+    "location": "Nagpur",
+    "industry": "Finance"
+  },
+  {
+    "id": 86,
+    "name": "Orbitex 86",
+    "location": "Jaipur",
+    "industry": "Travel"
+  },
+  {
+    "id": 87,
+    "name": "Epic Innovators 87",
+    "location": "Bangalore",
+    "industry": "Logistics"
+  },
+  {
+    "id": 88,
+    "name": "CloudSync 88",
+    "location": "Mumbai",
+    "industry": "Retail"
+  },
+  {
+    "id": 89,
+    "name": "Vertex Solutions 89",
+    "location": "Gurgaon",
+    "industry": "Consulting"
+  },
+  {
+    "id": 90,
+    "name": "HexaGrid 90",
+    "location": "Nagpur",
+    "industry": "Retail"
+  },
+  {
+    "id": 91,
+    "name": "Steady Brains 91",
+    "location": "Delhi",
+    "industry": "Edtech"
+  },
+  {
+    "id": 92,
+    "name": "Nova Industries 92",
+    "location": "Lucknow",
+    "industry": "Healthcare"
+  },
+  {
+    "id": 93,
+    "name": "NanoByte 93",
+    "location": "Coimbatore",
+    "industry": "Media"
+  },
+  {
+    "id": 94,
+    "name": "Helio Innovations 94",
+    "location": "Chennai",
+    "industry": "Manufacturing"
+  },
+  {
+    "id": 95,
+    "name": "SnapRide 95",
+    "location": "Bangalore",
+    "industry": "Consulting"
+  },
+  {
+    "id": 96,
+    "name": "Apex Media 96",
+    "location": "Nagpur",
+    "industry": "Travel"
+  },
+  {
+    "id": 97,
+    "name": "BluePeak 97",
+    "location": "Bangalore",
+    "industry": "Finance"
+  },
+  {
+    "id": 98,
+    "name": "SmartLoom 98",
+    "location": "Kolkata",
+    "industry": "Logistics"
+  },
+  {
+    "id": 99,
+    "name": "PixelWorks 99",
+    "location": "Noida",
+    "industry": "Retail"
+  },
+  {
+    "id": 100,
+    "name": "Solaris Corp 100",
+    "location": "Lucknow",
+    "industry": "Energy"
+  }
+]
